@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-red: #B91C1C;
+  --color-brand-red-hover: #DC2626;
+  --color-brand-dark: #0A0A0A;
+  --color-brand-gray: #171717;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@400;700;800;900&display=swap');
+
+  body {
+    @apply bg-[#050505] text-white overflow-x-hidden antialiased;
+  }
+
+  ::selection {
+    @apply bg-brand-red text-white;
+  }
+}
+
+@layer utilities {
+    .bg-carbon {
+        background-image: radial-gradient(#222 1px, transparent 1px);
+        background-size: 10px 10px;
+    }
+}
+
+/* Custom scrollbar for that premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B91C1C;
+}
